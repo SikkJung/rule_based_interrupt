@@ -1,0 +1,1457 @@
+
+rule_based_interrupt.elf:     file format elf32-avr
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .data         00000066  00800100  00000788  0000081c  2**0
+                  CONTENTS, ALLOC, LOAD, DATA
+  1 .text         00000788  00000000  00000000  00000094  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  2 .bss          0000000e  00800166  00800166  00000882  2**0
+                  ALLOC
+  3 .comment      00000030  00000000  00000000  00000882  2**0
+                  CONTENTS, READONLY
+  4 .note.gnu.avr.deviceinfo 00000040  00000000  00000000  000008b4  2**2
+                  CONTENTS, READONLY
+  5 .debug_aranges 00000230  00000000  00000000  000008f4  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  6 .debug_info   0000208a  00000000  00000000  00000b24  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  7 .debug_abbrev 00001186  00000000  00000000  00002bae  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  8 .debug_line   0000130c  00000000  00000000  00003d34  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  9 .debug_frame  00000454  00000000  00000000  00005040  2**2
+                  CONTENTS, READONLY, DEBUGGING
+ 10 .debug_str    00000837  00000000  00000000  00005494  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 11 .debug_loc    00000e11  00000000  00000000  00005ccb  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 12 .debug_ranges 00000190  00000000  00000000  00006adc  2**0
+                  CONTENTS, READONLY, DEBUGGING
+
+Disassembly of section .text:
+
+00000000 <__vectors>:
+   0:	45 c0       	rjmp	.+138    	; 0x8c <__ctors_end>
+   2:	00 00       	nop
+   4:	60 c0       	rjmp	.+192    	; 0xc6 <__bad_interrupt>
+   6:	00 00       	nop
+   8:	5e c0       	rjmp	.+188    	; 0xc6 <__bad_interrupt>
+   a:	00 00       	nop
+   c:	5c c0       	rjmp	.+184    	; 0xc6 <__bad_interrupt>
+   e:	00 00       	nop
+  10:	5a c0       	rjmp	.+180    	; 0xc6 <__bad_interrupt>
+  12:	00 00       	nop
+  14:	58 c0       	rjmp	.+176    	; 0xc6 <__bad_interrupt>
+  16:	00 00       	nop
+  18:	56 c0       	rjmp	.+172    	; 0xc6 <__bad_interrupt>
+  1a:	00 00       	nop
+  1c:	54 c0       	rjmp	.+168    	; 0xc6 <__bad_interrupt>
+  1e:	00 00       	nop
+  20:	52 c0       	rjmp	.+164    	; 0xc6 <__bad_interrupt>
+  22:	00 00       	nop
+  24:	50 c0       	rjmp	.+160    	; 0xc6 <__bad_interrupt>
+  26:	00 00       	nop
+  28:	4e c0       	rjmp	.+156    	; 0xc6 <__bad_interrupt>
+  2a:	00 00       	nop
+  2c:	4c c0       	rjmp	.+152    	; 0xc6 <__bad_interrupt>
+  2e:	00 00       	nop
+  30:	4a c0       	rjmp	.+148    	; 0xc6 <__bad_interrupt>
+  32:	00 00       	nop
+  34:	48 c0       	rjmp	.+144    	; 0xc6 <__bad_interrupt>
+  36:	00 00       	nop
+  38:	46 c0       	rjmp	.+140    	; 0xc6 <__bad_interrupt>
+  3a:	00 00       	nop
+  3c:	76 c2       	rjmp	.+1260   	; 0x52a <__vector_15>
+  3e:	00 00       	nop
+  40:	42 c0       	rjmp	.+132    	; 0xc6 <__bad_interrupt>
+  42:	00 00       	nop
+  44:	40 c0       	rjmp	.+128    	; 0xc6 <__bad_interrupt>
+  46:	00 00       	nop
+  48:	3e c0       	rjmp	.+124    	; 0xc6 <__bad_interrupt>
+  4a:	00 00       	nop
+  4c:	3c c0       	rjmp	.+120    	; 0xc6 <__bad_interrupt>
+  4e:	00 00       	nop
+  50:	3a c0       	rjmp	.+116    	; 0xc6 <__bad_interrupt>
+  52:	00 00       	nop
+  54:	38 c0       	rjmp	.+112    	; 0xc6 <__bad_interrupt>
+  56:	00 00       	nop
+  58:	36 c0       	rjmp	.+108    	; 0xc6 <__bad_interrupt>
+  5a:	00 00       	nop
+  5c:	34 c0       	rjmp	.+104    	; 0xc6 <__bad_interrupt>
+  5e:	00 00       	nop
+  60:	32 c0       	rjmp	.+100    	; 0xc6 <__bad_interrupt>
+  62:	00 00       	nop
+  64:	30 c0       	rjmp	.+96     	; 0xc6 <__bad_interrupt>
+  66:	00 00       	nop
+  68:	2e c0       	rjmp	.+92     	; 0xc6 <__bad_interrupt>
+  6a:	00 00       	nop
+  6c:	2c c0       	rjmp	.+88     	; 0xc6 <__bad_interrupt>
+  6e:	00 00       	nop
+  70:	2a c0       	rjmp	.+84     	; 0xc6 <__bad_interrupt>
+  72:	00 00       	nop
+  74:	28 c0       	rjmp	.+80     	; 0xc6 <__bad_interrupt>
+  76:	00 00       	nop
+  78:	26 c0       	rjmp	.+76     	; 0xc6 <__bad_interrupt>
+  7a:	00 00       	nop
+  7c:	24 c0       	rjmp	.+72     	; 0xc6 <__bad_interrupt>
+  7e:	00 00       	nop
+  80:	22 c0       	rjmp	.+68     	; 0xc6 <__bad_interrupt>
+  82:	00 00       	nop
+  84:	20 c0       	rjmp	.+64     	; 0xc6 <__bad_interrupt>
+  86:	00 00       	nop
+  88:	1e c0       	rjmp	.+60     	; 0xc6 <__bad_interrupt>
+	...
+
+0000008c <__ctors_end>:
+  8c:	11 24       	eor	r1, r1
+  8e:	1f be       	out	0x3f, r1	; 63
+  90:	cf ef       	ldi	r28, 0xFF	; 255
+  92:	d0 e1       	ldi	r29, 0x10	; 16
+  94:	de bf       	out	0x3e, r29	; 62
+  96:	cd bf       	out	0x3d, r28	; 61
+
+00000098 <__do_copy_data>:
+  98:	11 e0       	ldi	r17, 0x01	; 1
+  9a:	a0 e0       	ldi	r26, 0x00	; 0
+  9c:	b1 e0       	ldi	r27, 0x01	; 1
+  9e:	e8 e8       	ldi	r30, 0x88	; 136
+  a0:	f7 e0       	ldi	r31, 0x07	; 7
+  a2:	00 e0       	ldi	r16, 0x00	; 0
+  a4:	0b bf       	out	0x3b, r16	; 59
+  a6:	02 c0       	rjmp	.+4      	; 0xac <__do_copy_data+0x14>
+  a8:	07 90       	elpm	r0, Z+
+  aa:	0d 92       	st	X+, r0
+  ac:	a6 36       	cpi	r26, 0x66	; 102
+  ae:	b1 07       	cpc	r27, r17
+  b0:	d9 f7       	brne	.-10     	; 0xa8 <__do_copy_data+0x10>
+
+000000b2 <__do_clear_bss>:
+  b2:	21 e0       	ldi	r18, 0x01	; 1
+  b4:	a6 e6       	ldi	r26, 0x66	; 102
+  b6:	b1 e0       	ldi	r27, 0x01	; 1
+  b8:	01 c0       	rjmp	.+2      	; 0xbc <.do_clear_bss_start>
+
+000000ba <.do_clear_bss_loop>:
+  ba:	1d 92       	st	X+, r1
+
+000000bc <.do_clear_bss_start>:
+  bc:	a4 37       	cpi	r26, 0x74	; 116
+  be:	b2 07       	cpc	r27, r18
+  c0:	e1 f7       	brne	.-8      	; 0xba <.do_clear_bss_loop>
+  c2:	12 d3       	rcall	.+1572   	; 0x6e8 <main>
+  c4:	5f c3       	rjmp	.+1726   	; 0x784 <_exit>
+
+000000c6 <__bad_interrupt>:
+  c6:	9c cf       	rjmp	.-200    	; 0x0 <__vectors>
+
+000000c8 <output_control_init>:
+
+static RiskLevel last_level = LEVEL_LOW;
+static uint32_t  last_lcd_ms = 0;
+
+void output_control_init(void) {
+    led_init();
+  c8:	12 d2       	rcall	.+1060   	; 0x4ee <led_init>
+    buzzer_init();
+  ca:	8a d0       	rcall	.+276    	; 0x1e0 <buzzer_init>
+    lcd_init();
+  cc:	72 d1       	rcall	.+740    	; 0x3b2 <lcd_init>
+  ce:	10 92 6a 01 	sts	0x016A, r1	; 0x80016a <last_level>
+    last_level = LEVEL_LOW;
+  d2:	08 95       	ret
+
+000000d4 <output_control_update>:
+  d4:	cf 92       	push	r12
+}
+
+void output_control_update(RiskResult *result) {
+  d6:	df 92       	push	r13
+  d8:	ef 92       	push	r14
+  da:	ff 92       	push	r15
+  dc:	0f 93       	push	r16
+  de:	1f 93       	push	r17
+  e0:	cf 93       	push	r28
+  e2:	df 93       	push	r29
+  e4:	ec 01       	movw	r28, r24
+
+    // ── LED: 매 호출마다 즉시 갱신 ──────────────────
+    switch (result->level) {
+  e6:	88 81       	ld	r24, Y
+  e8:	81 30       	cpi	r24, 0x01	; 1
+  ea:	31 f0       	breq	.+12     	; 0xf8 <output_control_update+0x24>
+  ec:	18 f0       	brcs	.+6      	; 0xf4 <output_control_update+0x20>
+  ee:	82 30       	cpi	r24, 0x02	; 2
+  f0:	29 f0       	breq	.+10     	; 0xfc <output_control_update+0x28>
+  f2:	05 c0       	rjmp	.+10     	; 0xfe <output_control_update+0x2a>
+        case LEVEL_LOW:    led_green();  break;
+  f4:	e3 d1       	rcall	.+966    	; 0x4bc <led_green>
+  f6:	03 c0       	rjmp	.+6      	; 0xfe <output_control_update+0x2a>
+        case LEVEL_MEDIUM: led_yellow(); break;
+  f8:	e8 d1       	rcall	.+976    	; 0x4ca <led_yellow>
+  fa:	01 c0       	rjmp	.+2      	; 0xfe <output_control_update+0x2a>
+        case LEVEL_HIGH:   led_red();    break;
+  fc:	ed d1       	rcall	.+986    	; 0x4d8 <led_red>
+  fe:	88 81       	ld	r24, Y
+    }
+
+    // ── 부저: non-blocking 상태머신 트리거 ──────────
+    if (result->level == LEVEL_LOW) {
+ 100:	81 11       	cpse	r24, r1
+ 102:	06 c0       	rjmp	.+12     	; 0x110 <output_control_update+0x3c>
+ 104:	80 91 6a 01 	lds	r24, 0x016A	; 0x80016a <last_level>
+        if (last_level != LEVEL_LOW) {
+ 108:	88 23       	and	r24, r24
+ 10a:	69 f0       	breq	.+26     	; 0x126 <output_control_update+0x52>
+            buzzer_off();
+ 10c:	74 d0       	rcall	.+232    	; 0x1f6 <buzzer_off>
+ 10e:	0b c0       	rjmp	.+22     	; 0x126 <output_control_update+0x52>
+        }
+    } else if (result->level == LEVEL_MEDIUM) {
+ 110:	81 30       	cpi	r24, 0x01	; 1
+        if (!buzzer_is_active()) {
+ 112:	29 f4       	brne	.+10     	; 0x11e <output_control_update+0x4a>
+ 114:	90 d0       	rcall	.+288    	; 0x236 <buzzer_is_active>
+ 116:	81 11       	cpse	r24, r1
+            buzzer_short();
+ 118:	06 c0       	rjmp	.+12     	; 0x126 <output_control_update+0x52>
+        }
+    } else { // LEVEL_HIGH
+        if (!buzzer_is_active()) {
+ 11a:	71 d0       	rcall	.+226    	; 0x1fe <buzzer_short>
+ 11c:	04 c0       	rjmp	.+8      	; 0x126 <output_control_update+0x52>
+ 11e:	8b d0       	rcall	.+278    	; 0x236 <buzzer_is_active>
+ 120:	81 11       	cpse	r24, r1
+            buzzer_long();
+ 122:	01 c0       	rjmp	.+2      	; 0x126 <output_control_update+0x52>
+ 124:	7a d0       	rcall	.+244    	; 0x21a <buzzer_long>
+        }
+    }
+
+    // ── LCD: 거리 변화 또는 5초마다 강제 갱신 ──────
+    uint32_t now_ms = get_tick_ms();
+ 126:	f0 d1       	rcall	.+992    	; 0x508 <get_tick_ms>
+ 128:	6b 01       	movw	r12, r22
+ 12a:	7c 01       	movw	r14, r24
+ 12c:	88 81       	ld	r24, Y
+    if (result->level != last_level || (now_ms - last_lcd_ms) >= 500) {
+ 12e:	90 91 6a 01 	lds	r25, 0x016A	; 0x80016a <last_level>
+ 132:	89 13       	cpse	r24, r25
+ 134:	15 c0       	rjmp	.+42     	; 0x160 <output_control_update+0x8c>
+ 136:	40 91 66 01 	lds	r20, 0x0166	; 0x800166 <__data_end>
+ 13a:	50 91 67 01 	lds	r21, 0x0167	; 0x800167 <__data_end+0x1>
+ 13e:	60 91 68 01 	lds	r22, 0x0168	; 0x800168 <__data_end+0x2>
+ 142:	70 91 69 01 	lds	r23, 0x0169	; 0x800169 <__data_end+0x3>
+ 146:	97 01       	movw	r18, r14
+ 148:	86 01       	movw	r16, r12
+ 14a:	04 1b       	sub	r16, r20
+ 14c:	15 0b       	sbc	r17, r21
+ 14e:	26 0b       	sbc	r18, r22
+ 150:	37 0b       	sbc	r19, r23
+ 152:	b9 01       	movw	r22, r18
+ 154:	a8 01       	movw	r20, r16
+ 156:	44 3f       	cpi	r20, 0xF4	; 244
+ 158:	51 40       	sbci	r21, 0x01	; 1
+ 15a:	61 05       	cpc	r22, r1
+ 15c:	71 05       	cpc	r23, r1
+ 15e:	60 f0       	brcs	.+24     	; 0x178 <output_control_update+0xa4>
+        lcd_display_status(result->level);
+ 160:	81 d1       	rcall	.+770    	; 0x464 <lcd_display_status>
+ 162:	88 81       	ld	r24, Y
+        last_level  = result->level;
+ 164:	80 93 6a 01 	sts	0x016A, r24	; 0x80016a <last_level>
+ 168:	c0 92 66 01 	sts	0x0166, r12	; 0x800166 <__data_end>
+        last_lcd_ms = now_ms;
+ 16c:	d0 92 67 01 	sts	0x0167, r13	; 0x800167 <__data_end+0x1>
+ 170:	e0 92 68 01 	sts	0x0168, r14	; 0x800168 <__data_end+0x2>
+ 174:	f0 92 69 01 	sts	0x0169, r15	; 0x800169 <__data_end+0x3>
+ 178:	df 91       	pop	r29
+    }
+}
+ 17a:	cf 91       	pop	r28
+ 17c:	1f 91       	pop	r17
+ 17e:	0f 91       	pop	r16
+ 180:	ff 90       	pop	r15
+ 182:	ef 90       	pop	r14
+ 184:	df 90       	pop	r13
+ 186:	cf 90       	pop	r12
+ 188:	08 95       	ret
+
+0000018a <rule_based_judge>:
+#include "rule_based.h"
+
+RiskResult rule_based_judge(SensorData *data) {
+	RiskResult result;
+
+	if (data->distance != 999 && data->distance < DIST_HIGH_CM) {
+ 18a:	fc 01       	movw	r30, r24
+ 18c:	80 81       	ld	r24, Z
+ 18e:	91 81       	ldd	r25, Z+1	; 0x01
+ 190:	83 30       	cpi	r24, 0x03	; 3
+ 192:	91 05       	cpc	r25, r1
+ 194:	18 f4       	brcc	.+6      	; 0x19c <rule_based_judge+0x12>
+		result.level = LEVEL_HIGH;
+ 196:	82 e0       	ldi	r24, 0x02	; 2
+		result.type  = RISK_COLLISION;
+ 198:	91 e0       	ldi	r25, 0x01	; 1
+ 19a:	08 95       	ret
+	} else if (data->distance != 999 && data->distance < DIST_MED_CM) {
+ 19c:	06 97       	sbiw	r24, 0x06	; 6
+ 19e:	18 f4       	brcc	.+6      	; 0x1a6 <rule_based_judge+0x1c>
+		result.level = LEVEL_MEDIUM;
+ 1a0:	81 e0       	ldi	r24, 0x01	; 1
+		result.type  = RISK_COLLISION;
+ 1a2:	91 e0       	ldi	r25, 0x01	; 1
+ 1a4:	08 95       	ret
+	} else {
+		result.level = LEVEL_LOW;
+ 1a6:	80 e0       	ldi	r24, 0x00	; 0
+		result.type  = RISK_NONE;
+ 1a8:	90 e0       	ldi	r25, 0x00	; 0
+	}
+
+	return result;
+}
+ 1aa:	08 95       	ret
+
+000001ac <sensor_fusion_init>:
+#include "sensor_fusion.h"
+
+void sensor_fusion_init(void) {
+	ultrasonic_init();
+ 1ac:	2d c2       	rjmp	.+1114   	; 0x608 <ultrasonic_init>
+ 1ae:	08 95       	ret
+
+000001b0 <sensor_fusion_read>:
+}
+
+void sensor_fusion_read(SensorData *data) {
+ 1b0:	cf 93       	push	r28
+ 1b2:	df 93       	push	r29
+ 1b4:	ec 01       	movw	r28, r24
+	data->distance = ultrasonic_read_cm();
+ 1b6:	32 d2       	rcall	.+1124   	; 0x61c <ultrasonic_read_cm>
+ 1b8:	99 83       	std	Y+1, r25	; 0x01
+ 1ba:	88 83       	st	Y, r24
+}
+ 1bc:	df 91       	pop	r29
+ 1be:	cf 91       	pop	r28
+ 1c0:	08 95       	ret
+
+000001c2 <buzzer_hw_on>:
+
+static BuzzerState buz_state = BUZ_IDLE;
+static uint32_t    buz_tick  = 0;       // 현재 상태 시작 시각 (ms)
+
+static void buzzer_hw_on(void) {
+    TCCR1A = (1 << COM1A0);
+ 1c2:	80 e4       	ldi	r24, 0x40	; 64
+ 1c4:	8f bd       	out	0x2f, r24	; 47
+    TCCR1B = (1 << WGM12) | PRESCALER_8;
+ 1c6:	8a e0       	ldi	r24, 0x0A	; 10
+ 1c8:	8e bd       	out	0x2e, r24	; 46
+    OCR1A  = BUZZER_OCR;
+ 1ca:	83 ef       	ldi	r24, 0xF3	; 243
+ 1cc:	91 e0       	ldi	r25, 0x01	; 1
+ 1ce:	9b bd       	out	0x2b, r25	; 43
+ 1d0:	8a bd       	out	0x2a, r24	; 42
+ 1d2:	08 95       	ret
+
+000001d4 <buzzer_hw_off>:
+}
+
+static void buzzer_hw_off(void) {
+    TCCR1A = 0;
+ 1d4:	1f bc       	out	0x2f, r1	; 47
+    TCCR1B = 0;
+ 1d6:	1e bc       	out	0x2e, r1	; 46
+    BUZZER_PORT &= ~(1 << BUZZER_PIN);
+ 1d8:	88 b3       	in	r24, 0x18	; 24
+ 1da:	8f 7d       	andi	r24, 0xDF	; 223
+ 1dc:	88 bb       	out	0x18, r24	; 24
+ 1de:	08 95       	ret
+
+000001e0 <buzzer_init>:
+}
+
+void buzzer_init(void) {
+    BUZZER_DDR  |= (1 << BUZZER_PIN);
+ 1e0:	87 b3       	in	r24, 0x17	; 23
+ 1e2:	80 62       	ori	r24, 0x20	; 32
+ 1e4:	87 bb       	out	0x17, r24	; 23
+    BUZZER_PORT &= ~(1 << BUZZER_PIN);
+ 1e6:	88 b3       	in	r24, 0x18	; 24
+ 1e8:	8f 7d       	andi	r24, 0xDF	; 223
+ 1ea:	88 bb       	out	0x18, r24	; 24
+    TCCR1A = 0;
+ 1ec:	1f bc       	out	0x2f, r1	; 47
+    TCCR1B = 0;
+ 1ee:	1e bc       	out	0x2e, r1	; 46
+    buz_state = BUZ_IDLE;
+ 1f0:	10 92 6f 01 	sts	0x016F, r1	; 0x80016f <buz_state>
+ 1f4:	08 95       	ret
+
+000001f6 <buzzer_off>:
+}
+
+void buzzer_off(void) {
+    buz_state = BUZ_IDLE;
+ 1f6:	10 92 6f 01 	sts	0x016F, r1	; 0x80016f <buz_state>
+    buzzer_hw_off();
+ 1fa:	ec cf       	rjmp	.-40     	; 0x1d4 <buzzer_hw_off>
+ 1fc:	08 95       	ret
+
+000001fe <buzzer_short>:
+}
+
+// 짧게 두 번 (MEDIUM): 100ms ON → 100ms OFF → 100ms ON = 총 300ms
+void buzzer_short(void) {
+    buz_state = BUZ_SHORT_ON1;
+ 1fe:	81 e0       	ldi	r24, 0x01	; 1
+ 200:	80 93 6f 01 	sts	0x016F, r24	; 0x80016f <buz_state>
+    buz_tick  = get_tick_ms();
+ 204:	81 d1       	rcall	.+770    	; 0x508 <get_tick_ms>
+ 206:	60 93 6b 01 	sts	0x016B, r22	; 0x80016b <buz_tick>
+ 20a:	70 93 6c 01 	sts	0x016C, r23	; 0x80016c <buz_tick+0x1>
+ 20e:	80 93 6d 01 	sts	0x016D, r24	; 0x80016d <buz_tick+0x2>
+ 212:	90 93 6e 01 	sts	0x016E, r25	; 0x80016e <buz_tick+0x3>
+    buzzer_hw_on();
+ 216:	d5 cf       	rjmp	.-86     	; 0x1c2 <buzzer_hw_on>
+ 218:	08 95       	ret
+
+0000021a <buzzer_long>:
+ 21a:	84 e0       	ldi	r24, 0x04	; 4
+}
+
+// 길게 한 번 (HIGH): 800ms ON
+void buzzer_long(void) {
+    buz_state = BUZ_LONG_ON;
+ 21c:	80 93 6f 01 	sts	0x016F, r24	; 0x80016f <buz_state>
+    buz_tick  = get_tick_ms();
+ 220:	73 d1       	rcall	.+742    	; 0x508 <get_tick_ms>
+ 222:	60 93 6b 01 	sts	0x016B, r22	; 0x80016b <buz_tick>
+ 226:	70 93 6c 01 	sts	0x016C, r23	; 0x80016c <buz_tick+0x1>
+ 22a:	80 93 6d 01 	sts	0x016D, r24	; 0x80016d <buz_tick+0x2>
+ 22e:	90 93 6e 01 	sts	0x016E, r25	; 0x80016e <buz_tick+0x3>
+    buzzer_hw_on();
+ 232:	c7 cf       	rjmp	.-114    	; 0x1c2 <buzzer_hw_on>
+ 234:	08 95       	ret
+
+00000236 <buzzer_is_active>:
+ 236:	81 e0       	ldi	r24, 0x01	; 1
+}
+
+uint8_t buzzer_is_active(void) {
+    return (buz_state != BUZ_IDLE) ? 1 : 0;
+ 238:	90 91 6f 01 	lds	r25, 0x016F	; 0x80016f <buz_state>
+ 23c:	91 11       	cpse	r25, r1
+ 23e:	01 c0       	rjmp	.+2      	; 0x242 <buzzer_is_active+0xc>
+ 240:	80 e0       	ldi	r24, 0x00	; 0
+}
+ 242:	08 95       	ret
+
+00000244 <buzzer_update>:
+
+// 메인 루프에서 매 반복 호출 - _delay 없이 상태 전이만 수행
+void buzzer_update(void) {
+ 244:	cf 92       	push	r12
+ 246:	df 92       	push	r13
+ 248:	ef 92       	push	r14
+ 24a:	ff 92       	push	r15
+    uint32_t now     = get_tick_ms();
+ 24c:	5d d1       	rcall	.+698    	; 0x508 <get_tick_ms>
+ 24e:	6b 01       	movw	r12, r22
+ 250:	7c 01       	movw	r14, r24
+    uint32_t elapsed = now - buz_tick;
+ 252:	80 91 6b 01 	lds	r24, 0x016B	; 0x80016b <buz_tick>
+ 256:	90 91 6c 01 	lds	r25, 0x016C	; 0x80016c <buz_tick+0x1>
+ 25a:	a0 91 6d 01 	lds	r26, 0x016D	; 0x80016d <buz_tick+0x2>
+ 25e:	b0 91 6e 01 	lds	r27, 0x016E	; 0x80016e <buz_tick+0x3>
+ 262:	b7 01       	movw	r22, r14
+ 264:	a6 01       	movw	r20, r12
+ 266:	48 1b       	sub	r20, r24
+ 268:	59 0b       	sbc	r21, r25
+ 26a:	6a 0b       	sbc	r22, r26
+ 26c:	7b 0b       	sbc	r23, r27
+
+    switch (buz_state) {
+ 26e:	80 91 6f 01 	lds	r24, 0x016F	; 0x80016f <buz_state>
+ 272:	82 30       	cpi	r24, 0x02	; 2
+ 274:	d9 f0       	breq	.+54     	; 0x2ac <buzzer_update+0x68>
+ 276:	18 f4       	brcc	.+6      	; 0x27e <buzzer_update+0x3a>
+ 278:	81 30       	cpi	r24, 0x01	; 1
+ 27a:	31 f0       	breq	.+12     	; 0x288 <buzzer_update+0x44>
+ 27c:	3a c0       	rjmp	.+116    	; 0x2f2 <buzzer_update+0xae>
+ 27e:	83 30       	cpi	r24, 0x03	; 3
+ 280:	39 f1       	breq	.+78     	; 0x2d0 <buzzer_update+0x8c>
+ 282:	84 30       	cpi	r24, 0x04	; 4
+ 284:	71 f1       	breq	.+92     	; 0x2e2 <buzzer_update+0x9e>
+ 286:	35 c0       	rjmp	.+106    	; 0x2f2 <buzzer_update+0xae>
+        case BUZ_SHORT_ON1:
+            if (elapsed >= 100) {
+ 288:	44 36       	cpi	r20, 0x64	; 100
+ 28a:	51 05       	cpc	r21, r1
+ 28c:	61 05       	cpc	r22, r1
+ 28e:	71 05       	cpc	r23, r1
+                buzzer_hw_off();
+ 290:	80 f1       	brcs	.+96     	; 0x2f2 <buzzer_update+0xae>
+ 292:	a0 df       	rcall	.-192    	; 0x1d4 <buzzer_hw_off>
+                buz_state = BUZ_SHORT_OFF;
+ 294:	82 e0       	ldi	r24, 0x02	; 2
+ 296:	80 93 6f 01 	sts	0x016F, r24	; 0x80016f <buz_state>
+                buz_tick  = now;
+ 29a:	c0 92 6b 01 	sts	0x016B, r12	; 0x80016b <buz_tick>
+ 29e:	d0 92 6c 01 	sts	0x016C, r13	; 0x80016c <buz_tick+0x1>
+ 2a2:	e0 92 6d 01 	sts	0x016D, r14	; 0x80016d <buz_tick+0x2>
+ 2a6:	f0 92 6e 01 	sts	0x016E, r15	; 0x80016e <buz_tick+0x3>
+ 2aa:	23 c0       	rjmp	.+70     	; 0x2f2 <buzzer_update+0xae>
+            }
+            break;
+
+        case BUZ_SHORT_OFF:
+            if (elapsed >= 100) {
+ 2ac:	44 36       	cpi	r20, 0x64	; 100
+ 2ae:	51 05       	cpc	r21, r1
+ 2b0:	61 05       	cpc	r22, r1
+ 2b2:	71 05       	cpc	r23, r1
+                buzzer_hw_on();
+ 2b4:	f0 f0       	brcs	.+60     	; 0x2f2 <buzzer_update+0xae>
+ 2b6:	85 df       	rcall	.-246    	; 0x1c2 <buzzer_hw_on>
+                buz_state = BUZ_SHORT_ON2;
+ 2b8:	83 e0       	ldi	r24, 0x03	; 3
+ 2ba:	80 93 6f 01 	sts	0x016F, r24	; 0x80016f <buz_state>
+                buz_tick  = now;
+ 2be:	c0 92 6b 01 	sts	0x016B, r12	; 0x80016b <buz_tick>
+ 2c2:	d0 92 6c 01 	sts	0x016C, r13	; 0x80016c <buz_tick+0x1>
+ 2c6:	e0 92 6d 01 	sts	0x016D, r14	; 0x80016d <buz_tick+0x2>
+ 2ca:	f0 92 6e 01 	sts	0x016E, r15	; 0x80016e <buz_tick+0x3>
+ 2ce:	11 c0       	rjmp	.+34     	; 0x2f2 <buzzer_update+0xae>
+            }
+            break;
+
+        case BUZ_SHORT_ON2:
+            if (elapsed >= 100) {
+ 2d0:	44 36       	cpi	r20, 0x64	; 100
+ 2d2:	51 05       	cpc	r21, r1
+ 2d4:	61 05       	cpc	r22, r1
+ 2d6:	71 05       	cpc	r23, r1
+                buzzer_hw_off();
+ 2d8:	60 f0       	brcs	.+24     	; 0x2f2 <buzzer_update+0xae>
+ 2da:	7c df       	rcall	.-264    	; 0x1d4 <buzzer_hw_off>
+                buz_state = BUZ_IDLE;
+ 2dc:	10 92 6f 01 	sts	0x016F, r1	; 0x80016f <buz_state>
+ 2e0:	08 c0       	rjmp	.+16     	; 0x2f2 <buzzer_update+0xae>
+            }
+            break;
+
+        case BUZ_LONG_ON:
+            if (elapsed >= 800) {
+ 2e2:	40 32       	cpi	r20, 0x20	; 32
+ 2e4:	53 40       	sbci	r21, 0x03	; 3
+ 2e6:	61 05       	cpc	r22, r1
+ 2e8:	71 05       	cpc	r23, r1
+                buzzer_hw_off();
+ 2ea:	18 f0       	brcs	.+6      	; 0x2f2 <buzzer_update+0xae>
+ 2ec:	73 df       	rcall	.-282    	; 0x1d4 <buzzer_hw_off>
+                buz_state = BUZ_IDLE;
+ 2ee:	10 92 6f 01 	sts	0x016F, r1	; 0x80016f <buz_state>
+            break;
+
+        case BUZ_IDLE:
+            break;
+    }
+}
+ 2f2:	ff 90       	pop	r15
+ 2f4:	ef 90       	pop	r14
+ 2f6:	df 90       	pop	r13
+ 2f8:	cf 90       	pop	r12
+ 2fa:	08 95       	ret
+
+000002fc <lcd_i2c_write>:
+        num /= 10;
+    }
+    while (i > 0) {
+        lcd_send_char(buf[--i]);
+    }
+}
+ 2fc:	cf 93       	push	r28
+ 2fe:	c8 2f       	mov	r28, r24
+ 300:	5c d1       	rcall	.+696    	; 0x5ba <twi_start>
+ 302:	81 11       	cpse	r24, r1
+ 304:	02 c0       	rjmp	.+4      	; 0x30a <lcd_i2c_write+0xe>
+ 306:	6f d1       	rcall	.+734    	; 0x5e6 <twi_stop>
+ 308:	17 c0       	rjmp	.+46     	; 0x338 <lcd_i2c_write+0x3c>
+ 30a:	8e e4       	ldi	r24, 0x4E	; 78
+ 30c:	76 d1       	rcall	.+748    	; 0x5fa <twi_write>
+ 30e:	88 23       	and	r24, r24
+ 310:	29 f0       	breq	.+10     	; 0x31c <lcd_i2c_write+0x20>
+ 312:	80 91 71 00 	lds	r24, 0x0071	; 0x800071 <__TEXT_REGION_LENGTH__+0x7e0071>
+ 316:	88 7f       	andi	r24, 0xF8	; 248
+ 318:	88 31       	cpi	r24, 0x18	; 24
+ 31a:	11 f0       	breq	.+4      	; 0x320 <lcd_i2c_write+0x24>
+ 31c:	64 d1       	rcall	.+712    	; 0x5e6 <twi_stop>
+ 31e:	0c c0       	rjmp	.+24     	; 0x338 <lcd_i2c_write+0x3c>
+ 320:	8c 2f       	mov	r24, r28
+ 322:	6b d1       	rcall	.+726    	; 0x5fa <twi_write>
+ 324:	88 23       	and	r24, r24
+ 326:	29 f0       	breq	.+10     	; 0x332 <lcd_i2c_write+0x36>
+ 328:	80 91 71 00 	lds	r24, 0x0071	; 0x800071 <__TEXT_REGION_LENGTH__+0x7e0071>
+ 32c:	88 7f       	andi	r24, 0xF8	; 248
+ 32e:	88 32       	cpi	r24, 0x28	; 40
+ 330:	11 f0       	breq	.+4      	; 0x336 <lcd_i2c_write+0x3a>
+ 332:	59 d1       	rcall	.+690    	; 0x5e6 <twi_stop>
+ 334:	01 c0       	rjmp	.+2      	; 0x338 <lcd_i2c_write+0x3c>
+ 336:	57 d1       	rcall	.+686    	; 0x5e6 <twi_stop>
+ 338:	cf 91       	pop	r28
+ 33a:	08 95       	ret
+
+0000033c <lcd_send_nibble>:
+ 33c:	cf 93       	push	r28
+ 33e:	80 7f       	andi	r24, 0xF0	; 240
+ 340:	86 2b       	or	r24, r22
+ 342:	c8 2f       	mov	r28, r24
+ 344:	c8 60       	ori	r28, 0x08	; 8
+ 346:	8c 60       	ori	r24, 0x0C	; 12
+ 348:	d9 df       	rcall	.-78     	; 0x2fc <lcd_i2c_write>
+ 34a:	85 e0       	ldi	r24, 0x05	; 5
+ 34c:	8a 95       	dec	r24
+ 34e:	f1 f7       	brne	.-4      	; 0x34c <lcd_send_nibble+0x10>
+ 350:	00 00       	nop
+ 352:	8c 2f       	mov	r24, r28
+ 354:	d3 df       	rcall	.-90     	; 0x2fc <lcd_i2c_write>
+ 356:	87 ec       	ldi	r24, 0xC7	; 199
+ 358:	90 e0       	ldi	r25, 0x00	; 0
+ 35a:	01 97       	sbiw	r24, 0x01	; 1
+ 35c:	f1 f7       	brne	.-4      	; 0x35a <lcd_send_nibble+0x1e>
+ 35e:	00 c0       	rjmp	.+0      	; 0x360 <lcd_send_nibble+0x24>
+ 360:	00 00       	nop
+ 362:	cf 91       	pop	r28
+ 364:	08 95       	ret
+
+00000366 <lcd_send_cmd>:
+ 366:	cf 93       	push	r28
+ 368:	c8 2f       	mov	r28, r24
+ 36a:	60 e0       	ldi	r22, 0x00	; 0
+ 36c:	80 7f       	andi	r24, 0xF0	; 240
+ 36e:	e6 df       	rcall	.-52     	; 0x33c <lcd_send_nibble>
+ 370:	60 e0       	ldi	r22, 0x00	; 0
+ 372:	8c 2f       	mov	r24, r28
+ 374:	82 95       	swap	r24
+ 376:	80 7f       	andi	r24, 0xF0	; 240
+ 378:	e1 df       	rcall	.-62     	; 0x33c <lcd_send_nibble>
+ 37a:	c4 30       	cpi	r28, 0x04	; 4
+ 37c:	30 f4       	brcc	.+12     	; 0x38a <lcd_send_cmd+0x24>
+ 37e:	8f e3       	ldi	r24, 0x3F	; 63
+ 380:	9f e1       	ldi	r25, 0x1F	; 31
+ 382:	01 97       	sbiw	r24, 0x01	; 1
+ 384:	f1 f7       	brne	.-4      	; 0x382 <lcd_send_cmd+0x1c>
+ 386:	00 c0       	rjmp	.+0      	; 0x388 <lcd_send_cmd+0x22>
+ 388:	00 00       	nop
+ 38a:	cf 91       	pop	r28
+ 38c:	08 95       	ret
+
+0000038e <lcd_send_char>:
+ 38e:	cf 93       	push	r28
+ 390:	c8 2f       	mov	r28, r24
+ 392:	61 e0       	ldi	r22, 0x01	; 1
+ 394:	80 7f       	andi	r24, 0xF0	; 240
+ 396:	d2 df       	rcall	.-92     	; 0x33c <lcd_send_nibble>
+ 398:	61 e0       	ldi	r22, 0x01	; 1
+ 39a:	8c 2f       	mov	r24, r28
+ 39c:	82 95       	swap	r24
+ 39e:	80 7f       	andi	r24, 0xF0	; 240
+ 3a0:	cd df       	rcall	.-102    	; 0x33c <lcd_send_nibble>
+ 3a2:	87 ec       	ldi	r24, 0xC7	; 199
+ 3a4:	90 e0       	ldi	r25, 0x00	; 0
+ 3a6:	01 97       	sbiw	r24, 0x01	; 1
+ 3a8:	f1 f7       	brne	.-4      	; 0x3a6 <lcd_send_char+0x18>
+ 3aa:	00 c0       	rjmp	.+0      	; 0x3ac <lcd_send_char+0x1e>
+ 3ac:	00 00       	nop
+ 3ae:	cf 91       	pop	r28
+ 3b0:	08 95       	ret
+
+000003b2 <lcd_init>:
+ 3b2:	e0 d0       	rcall	.+448    	; 0x574 <twi_init>
+ 3b4:	2f ef       	ldi	r18, 0xFF	; 255
+ 3b6:	80 e7       	ldi	r24, 0x70	; 112
+ 3b8:	92 e0       	ldi	r25, 0x02	; 2
+ 3ba:	21 50       	subi	r18, 0x01	; 1
+ 3bc:	80 40       	sbci	r24, 0x00	; 0
+ 3be:	90 40       	sbci	r25, 0x00	; 0
+ 3c0:	e1 f7       	brne	.-8      	; 0x3ba <lcd_init+0x8>
+ 3c2:	00 c0       	rjmp	.+0      	; 0x3c4 <lcd_init+0x12>
+ 3c4:	00 00       	nop
+ 3c6:	60 e0       	ldi	r22, 0x00	; 0
+ 3c8:	80 e3       	ldi	r24, 0x30	; 48
+ 3ca:	b8 df       	rcall	.-144    	; 0x33c <lcd_send_nibble>
+ 3cc:	8f e1       	ldi	r24, 0x1F	; 31
+ 3ce:	9e e4       	ldi	r25, 0x4E	; 78
+ 3d0:	01 97       	sbiw	r24, 0x01	; 1
+ 3d2:	f1 f7       	brne	.-4      	; 0x3d0 <lcd_init+0x1e>
+ 3d4:	00 c0       	rjmp	.+0      	; 0x3d6 <lcd_init+0x24>
+ 3d6:	00 00       	nop
+ 3d8:	60 e0       	ldi	r22, 0x00	; 0
+ 3da:	80 e3       	ldi	r24, 0x30	; 48
+ 3dc:	af df       	rcall	.-162    	; 0x33c <lcd_send_nibble>
+ 3de:	8f e1       	ldi	r24, 0x1F	; 31
+ 3e0:	93 e0       	ldi	r25, 0x03	; 3
+ 3e2:	01 97       	sbiw	r24, 0x01	; 1
+ 3e4:	f1 f7       	brne	.-4      	; 0x3e2 <lcd_init+0x30>
+ 3e6:	00 c0       	rjmp	.+0      	; 0x3e8 <lcd_init+0x36>
+ 3e8:	00 00       	nop
+ 3ea:	60 e0       	ldi	r22, 0x00	; 0
+ 3ec:	80 e3       	ldi	r24, 0x30	; 48
+ 3ee:	a6 df       	rcall	.-180    	; 0x33c <lcd_send_nibble>
+ 3f0:	8f e1       	ldi	r24, 0x1F	; 31
+ 3f2:	93 e0       	ldi	r25, 0x03	; 3
+ 3f4:	01 97       	sbiw	r24, 0x01	; 1
+ 3f6:	f1 f7       	brne	.-4      	; 0x3f4 <lcd_init+0x42>
+ 3f8:	00 c0       	rjmp	.+0      	; 0x3fa <lcd_init+0x48>
+ 3fa:	00 00       	nop
+ 3fc:	60 e0       	ldi	r22, 0x00	; 0
+ 3fe:	80 e2       	ldi	r24, 0x20	; 32
+ 400:	9d df       	rcall	.-198    	; 0x33c <lcd_send_nibble>
+ 402:	8f e1       	ldi	r24, 0x1F	; 31
+ 404:	93 e0       	ldi	r25, 0x03	; 3
+ 406:	01 97       	sbiw	r24, 0x01	; 1
+ 408:	f1 f7       	brne	.-4      	; 0x406 <__LOCK_REGION_LENGTH__+0x6>
+ 40a:	00 c0       	rjmp	.+0      	; 0x40c <__LOCK_REGION_LENGTH__+0xc>
+ 40c:	00 00       	nop
+ 40e:	88 e2       	ldi	r24, 0x28	; 40
+ 410:	aa df       	rcall	.-172    	; 0x366 <lcd_send_cmd>
+ 412:	8c e0       	ldi	r24, 0x0C	; 12
+ 414:	a8 df       	rcall	.-176    	; 0x366 <lcd_send_cmd>
+ 416:	86 e0       	ldi	r24, 0x06	; 6
+ 418:	a6 df       	rcall	.-180    	; 0x366 <lcd_send_cmd>
+ 41a:	81 e0       	ldi	r24, 0x01	; 1
+ 41c:	a4 df       	rcall	.-184    	; 0x366 <lcd_send_cmd>
+ 41e:	8f e3       	ldi	r24, 0x3F	; 63
+ 420:	9f e1       	ldi	r25, 0x1F	; 31
+ 422:	01 97       	sbiw	r24, 0x01	; 1
+ 424:	f1 f7       	brne	.-4      	; 0x422 <__LOCK_REGION_LENGTH__+0x22>
+ 426:	00 c0       	rjmp	.+0      	; 0x428 <__LOCK_REGION_LENGTH__+0x28>
+ 428:	00 00       	nop
+ 42a:	08 95       	ret
+
+0000042c <lcd_clear>:
+ 42c:	81 e0       	ldi	r24, 0x01	; 1
+ 42e:	9b df       	rcall	.-202    	; 0x366 <lcd_send_cmd>
+ 430:	8f e3       	ldi	r24, 0x3F	; 63
+ 432:	9f e1       	ldi	r25, 0x1F	; 31
+ 434:	01 97       	sbiw	r24, 0x01	; 1
+ 436:	f1 f7       	brne	.-4      	; 0x434 <lcd_clear+0x8>
+ 438:	00 c0       	rjmp	.+0      	; 0x43a <lcd_clear+0xe>
+ 43a:	00 00       	nop
+ 43c:	08 95       	ret
+
+0000043e <lcd_set_cursor>:
+ 43e:	61 11       	cpse	r22, r1
+ 440:	02 c0       	rjmp	.+4      	; 0x446 <lcd_set_cursor+0x8>
+ 442:	80 58       	subi	r24, 0x80	; 128
+ 444:	01 c0       	rjmp	.+2      	; 0x448 <lcd_set_cursor+0xa>
+ 446:	80 54       	subi	r24, 0x40	; 64
+ 448:	8e cf       	rjmp	.-228    	; 0x366 <lcd_send_cmd>
+ 44a:	08 95       	ret
+
+0000044c <lcd_print>:
+ 44c:	cf 93       	push	r28
+ 44e:	df 93       	push	r29
+ 450:	ec 01       	movw	r28, r24
+ 452:	02 c0       	rjmp	.+4      	; 0x458 <lcd_print+0xc>
+ 454:	21 96       	adiw	r28, 0x01	; 1
+ 456:	9b df       	rcall	.-202    	; 0x38e <lcd_send_char>
+ 458:	88 81       	ld	r24, Y
+ 45a:	81 11       	cpse	r24, r1
+ 45c:	fb cf       	rjmp	.-10     	; 0x454 <lcd_print+0x8>
+ 45e:	df 91       	pop	r29
+ 460:	cf 91       	pop	r28
+ 462:	08 95       	ret
+
+00000464 <lcd_display_status>:
+
+void lcd_display_status(RiskLevel level) {
+ 464:	cf 93       	push	r28
+ 466:	c8 2f       	mov	r28, r24
+    lcd_clear();
+ 468:	e1 df       	rcall	.-62     	; 0x42c <lcd_clear>
+
+    // Line 1: 위험 등급
+    lcd_set_cursor(0, 0);
+ 46a:	60 e0       	ldi	r22, 0x00	; 0
+ 46c:	80 e0       	ldi	r24, 0x00	; 0
+ 46e:	e7 df       	rcall	.-50     	; 0x43e <lcd_set_cursor>
+    switch (level) {
+ 470:	c1 30       	cpi	r28, 0x01	; 1
+ 472:	41 f0       	breq	.+16     	; 0x484 <lcd_display_status+0x20>
+ 474:	18 f0       	brcs	.+6      	; 0x47c <lcd_display_status+0x18>
+ 476:	c2 30       	cpi	r28, 0x02	; 2
+ 478:	49 f0       	breq	.+18     	; 0x48c <lcd_display_status+0x28>
+ 47a:	0b c0       	rjmp	.+22     	; 0x492 <lcd_display_status+0x2e>
+        case LEVEL_LOW:    lcd_print("STATUS: SAFE    "); break;
+ 47c:	80 e0       	ldi	r24, 0x00	; 0
+ 47e:	91 e0       	ldi	r25, 0x01	; 1
+ 480:	e5 df       	rcall	.-54     	; 0x44c <lcd_print>
+ 482:	07 c0       	rjmp	.+14     	; 0x492 <lcd_display_status+0x2e>
+        case LEVEL_MEDIUM: lcd_print("STATUS: MEDIUM  "); break;
+ 484:	81 e1       	ldi	r24, 0x11	; 17
+ 486:	91 e0       	ldi	r25, 0x01	; 1
+ 488:	e1 df       	rcall	.-62     	; 0x44c <lcd_print>
+ 48a:	03 c0       	rjmp	.+6      	; 0x492 <lcd_display_status+0x2e>
+        case LEVEL_HIGH:   lcd_print("STATUS: HIGH !! "); break;
+ 48c:	82 e2       	ldi	r24, 0x22	; 34
+ 48e:	91 e0       	ldi	r25, 0x01	; 1
+ 490:	dd df       	rcall	.-70     	; 0x44c <lcd_print>
+    }
+
+    // Line 2: 거리 경고 메시지
+    lcd_set_cursor(0, 1);
+ 492:	61 e0       	ldi	r22, 0x01	; 1
+ 494:	80 e0       	ldi	r24, 0x00	; 0
+ 496:	d3 df       	rcall	.-90     	; 0x43e <lcd_set_cursor>
+ 498:	c1 30       	cpi	r28, 0x01	; 1
+    switch (level) {
+ 49a:	19 f0       	breq	.+6      	; 0x4a2 <lcd_display_status+0x3e>
+ 49c:	c2 30       	cpi	r28, 0x02	; 2
+ 49e:	29 f0       	breq	.+10     	; 0x4aa <lcd_display_status+0x46>
+ 4a0:	08 c0       	rjmp	.+16     	; 0x4b2 <lcd_display_status+0x4e>
+        case LEVEL_MEDIUM: lcd_print("It's close!     "); break;
+ 4a2:	83 e3       	ldi	r24, 0x33	; 51
+ 4a4:	91 e0       	ldi	r25, 0x01	; 1
+ 4a6:	d2 df       	rcall	.-92     	; 0x44c <lcd_print>
+ 4a8:	07 c0       	rjmp	.+14     	; 0x4b8 <lcd_display_status+0x54>
+        case LEVEL_HIGH:   lcd_print("Too close!      "); break;
+ 4aa:	84 e4       	ldi	r24, 0x44	; 68
+ 4ac:	91 e0       	ldi	r25, 0x01	; 1
+ 4ae:	ce df       	rcall	.-100    	; 0x44c <lcd_print>
+ 4b0:	03 c0       	rjmp	.+6      	; 0x4b8 <lcd_display_status+0x54>
+ 4b2:	85 e5       	ldi	r24, 0x55	; 85
+        default:           lcd_print("                "); break;
+ 4b4:	91 e0       	ldi	r25, 0x01	; 1
+ 4b6:	ca df       	rcall	.-108    	; 0x44c <lcd_print>
+ 4b8:	cf 91       	pop	r28
+ 4ba:	08 95       	ret
+
+000004bc <led_green>:
+	LED_DDR |= (1 << LED_GREEN) | (1 << LED_YELLOW) | (1 << LED_RED);
+	led_off();
+}
+
+void led_green(void) {
+	LED_PORT &= ~((1 << LED_YELLOW) | (1 << LED_RED));
+ 4bc:	85 b3       	in	r24, 0x15	; 21
+ 4be:	89 7f       	andi	r24, 0xF9	; 249
+ 4c0:	85 bb       	out	0x15, r24	; 21
+	LED_PORT |=  (1 << LED_GREEN);
+ 4c2:	85 b3       	in	r24, 0x15	; 21
+ 4c4:	81 60       	ori	r24, 0x01	; 1
+ 4c6:	85 bb       	out	0x15, r24	; 21
+ 4c8:	08 95       	ret
+
+000004ca <led_yellow>:
+}
+
+void led_yellow(void) {
+	LED_PORT &= ~((1 << LED_GREEN) | (1 << LED_RED));
+ 4ca:	85 b3       	in	r24, 0x15	; 21
+ 4cc:	8a 7f       	andi	r24, 0xFA	; 250
+ 4ce:	85 bb       	out	0x15, r24	; 21
+	LED_PORT |=  (1 << LED_YELLOW);
+ 4d0:	85 b3       	in	r24, 0x15	; 21
+ 4d2:	82 60       	ori	r24, 0x02	; 2
+ 4d4:	85 bb       	out	0x15, r24	; 21
+ 4d6:	08 95       	ret
+
+000004d8 <led_red>:
+}
+
+void led_red(void) {
+	LED_PORT &= ~((1 << LED_GREEN) | (1 << LED_YELLOW));
+ 4d8:	85 b3       	in	r24, 0x15	; 21
+ 4da:	8c 7f       	andi	r24, 0xFC	; 252
+ 4dc:	85 bb       	out	0x15, r24	; 21
+	LED_PORT |=  (1 << LED_RED);
+ 4de:	85 b3       	in	r24, 0x15	; 21
+ 4e0:	84 60       	ori	r24, 0x04	; 4
+ 4e2:	85 bb       	out	0x15, r24	; 21
+ 4e4:	08 95       	ret
+
+000004e6 <led_off>:
+}
+
+void led_off(void) {
+	LED_PORT &= ~((1 << LED_GREEN) | (1 << LED_YELLOW) | (1 << LED_RED));
+ 4e6:	85 b3       	in	r24, 0x15	; 21
+ 4e8:	88 7f       	andi	r24, 0xF8	; 248
+ 4ea:	85 bb       	out	0x15, r24	; 21
+ 4ec:	08 95       	ret
+
+000004ee <led_init>:
+﻿#include "led.h"
+
+void led_init(void) {
+	// 초록/노랑/빨강 핀 출력 설정
+	LED_DDR |= (1 << LED_GREEN) | (1 << LED_YELLOW) | (1 << LED_RED);
+ 4ee:	84 b3       	in	r24, 0x14	; 20
+ 4f0:	87 60       	ori	r24, 0x07	; 7
+ 4f2:	84 bb       	out	0x14, r24	; 20
+	led_off();
+ 4f4:	f8 cf       	rjmp	.-16     	; 0x4e6 <led_off>
+ 4f6:	08 95       	ret
+
+000004f8 <timer2_init>:
+static volatile uint32_t g_tick_ms = 0;
+
+// Timer0 CTC 모드, 프리스케일러 64
+// OCR0 = 249 → 16MHz / 64 / 250 = 1kHz = 1ms 인터럽트
+void timer2_init(void) {
+	TCCR0  = (1 << WGM01) | (1 << CS01) | (1 << CS00);  // CTC 모드 + 프리스케일러 64
+ 4f8:	8b e0       	ldi	r24, 0x0B	; 11
+ 4fa:	83 bf       	out	0x33, r24	; 51
+	OCR0   = 249;
+ 4fc:	89 ef       	ldi	r24, 0xF9	; 249
+ 4fe:	81 bf       	out	0x31, r24	; 49
+	TIMSK |= (1 << OCIE0);          // 비교일치 인터럽트 활성화
+ 500:	87 b7       	in	r24, 0x37	; 55
+ 502:	82 60       	ori	r24, 0x02	; 2
+ 504:	87 bf       	out	0x37, r24	; 55
+ 506:	08 95       	ret
+
+00000508 <get_tick_ms>:
+}
+
+// 8비트 MCU에서 32비트 변수를 원자적으로 읽기
+uint32_t get_tick_ms(void) {
+	uint32_t t;
+	ATOMIC_BLOCK(ATOMIC_RESTORESTATE) {
+ 508:	2f b7       	in	r18, 0x3f	; 63
+    return 1;
+}
+
+static __inline__ uint8_t __iCliRetVal(void)
+{
+    cli();
+ 50a:	f8 94       	cli
+ 50c:	31 e0       	ldi	r19, 0x01	; 1
+ 50e:	09 c0       	rjmp	.+18     	; 0x522 <get_tick_ms+0x1a>
+		t = g_tick_ms;
+ 510:	60 91 70 01 	lds	r22, 0x0170	; 0x800170 <g_tick_ms>
+ 514:	70 91 71 01 	lds	r23, 0x0171	; 0x800171 <g_tick_ms+0x1>
+ 518:	80 91 72 01 	lds	r24, 0x0172	; 0x800172 <g_tick_ms+0x2>
+ 51c:	90 91 73 01 	lds	r25, 0x0173	; 0x800173 <g_tick_ms+0x3>
+}
+
+// 8비트 MCU에서 32비트 변수를 원자적으로 읽기
+uint32_t get_tick_ms(void) {
+	uint32_t t;
+	ATOMIC_BLOCK(ATOMIC_RESTORESTATE) {
+ 520:	30 e0       	ldi	r19, 0x00	; 0
+ 522:	31 11       	cpse	r19, r1
+ 524:	f5 cf       	rjmp	.-22     	; 0x510 <get_tick_ms+0x8>
+    (void)__s;
+}
+
+static __inline__ void __iRestore(const  uint8_t *__s)
+{
+    SREG = *__s;
+ 526:	2f bf       	out	0x3f, r18	; 63
+		t = g_tick_ms;
+	}
+	return t;
+}
+ 528:	08 95       	ret
+
+0000052a <__vector_15>:
+
+ISR(TIMER0_COMP_vect) {
+ 52a:	1f 92       	push	r1
+ 52c:	0f 92       	push	r0
+ 52e:	0f b6       	in	r0, 0x3f	; 63
+ 530:	0f 92       	push	r0
+ 532:	11 24       	eor	r1, r1
+ 534:	8f 93       	push	r24
+ 536:	9f 93       	push	r25
+ 538:	af 93       	push	r26
+ 53a:	bf 93       	push	r27
+	g_tick_ms++;
+ 53c:	80 91 70 01 	lds	r24, 0x0170	; 0x800170 <g_tick_ms>
+ 540:	90 91 71 01 	lds	r25, 0x0171	; 0x800171 <g_tick_ms+0x1>
+ 544:	a0 91 72 01 	lds	r26, 0x0172	; 0x800172 <g_tick_ms+0x2>
+ 548:	b0 91 73 01 	lds	r27, 0x0173	; 0x800173 <g_tick_ms+0x3>
+ 54c:	01 96       	adiw	r24, 0x01	; 1
+ 54e:	a1 1d       	adc	r26, r1
+ 550:	b1 1d       	adc	r27, r1
+ 552:	80 93 70 01 	sts	0x0170, r24	; 0x800170 <g_tick_ms>
+ 556:	90 93 71 01 	sts	0x0171, r25	; 0x800171 <g_tick_ms+0x1>
+ 55a:	a0 93 72 01 	sts	0x0172, r26	; 0x800172 <g_tick_ms+0x2>
+ 55e:	b0 93 73 01 	sts	0x0173, r27	; 0x800173 <g_tick_ms+0x3>
+ 562:	bf 91       	pop	r27
+ 564:	af 91       	pop	r26
+ 566:	9f 91       	pop	r25
+ 568:	8f 91       	pop	r24
+ 56a:	0f 90       	pop	r0
+ 56c:	0f be       	out	0x3f, r0	; 63
+ 56e:	0f 90       	pop	r0
+ 570:	1f 90       	pop	r1
+ 572:	18 95       	reti
+
+00000574 <twi_init>:
+#include <util/twi.h>
+
+#define TWI_TIMEOUT 10000u  // ~수 ms @ 16MHz
+
+void twi_init(void) {
+    TWSR = 0x00;  // 프리스케일러 1
+ 574:	10 92 71 00 	sts	0x0071, r1	; 0x800071 <__TEXT_REGION_LENGTH__+0x7e0071>
+    TWBR = 72;    // 16MHz / (16 + 2*72*1) = 100kHz
+ 578:	88 e4       	ldi	r24, 0x48	; 72
+ 57a:	80 93 70 00 	sts	0x0070, r24	; 0x800070 <__TEXT_REGION_LENGTH__+0x7e0070>
+ 57e:	08 95       	ret
+
+00000580 <twi_wait>:
+}
+
+// TWINT 세트 대기; 타임아웃 시 TWI 하드웨어 리셋 후 0 반환
+static uint8_t twi_wait(void) {
+    uint16_t t = TWI_TIMEOUT;
+ 580:	80 e1       	ldi	r24, 0x10	; 16
+ 582:	97 e2       	ldi	r25, 0x27	; 39
+    while (!(TWCR & (1 << TWINT))) {
+ 584:	14 c0       	rjmp	.+40     	; 0x5ae <twi_wait+0x2e>
+        if (--t == 0) {
+ 586:	01 97       	sbiw	r24, 0x01	; 1
+ 588:	91 f4       	brne	.+36     	; 0x5ae <twi_wait+0x2e>
+            // 타임아웃: TWI 비활성화 후 STOP → 버스 강제 해제
+            TWCR = (1 << TWINT) | (1 << TWSTO) | (1 << TWEN);
+ 58a:	e4 e7       	ldi	r30, 0x74	; 116
+ 58c:	f0 e0       	ldi	r31, 0x00	; 0
+ 58e:	84 e9       	ldi	r24, 0x94	; 148
+ 590:	80 83       	st	Z, r24
+	#else
+		//round up by default
+		__ticks_dc = (uint32_t)(ceil(fabs(__tmp)));
+	#endif
+
+	__builtin_avr_delay_cycles(__ticks_dc);
+ 592:	8f e8       	ldi	r24, 0x8F	; 143
+ 594:	91 e0       	ldi	r25, 0x01	; 1
+ 596:	01 97       	sbiw	r24, 0x01	; 1
+ 598:	f1 f7       	brne	.-4      	; 0x596 <twi_wait+0x16>
+ 59a:	00 c0       	rjmp	.+0      	; 0x59c <twi_wait+0x1c>
+ 59c:	00 00       	nop
+            _delay_us(100);
+            TWCR = 0;
+ 59e:	10 82       	st	Z, r1
+ 5a0:	95 e3       	ldi	r25, 0x35	; 53
+ 5a2:	9a 95       	dec	r25
+ 5a4:	f1 f7       	brne	.-4      	; 0x5a2 <twi_wait+0x22>
+ 5a6:	00 00       	nop
+            _delay_us(10);
+            twi_init();   // SCL/SDA 재설정
+ 5a8:	e5 df       	rcall	.-54     	; 0x574 <twi_init>
+            return 0;
+ 5aa:	80 e0       	ldi	r24, 0x00	; 0
+ 5ac:	08 95       	ret
+}
+
+// TWINT 세트 대기; 타임아웃 시 TWI 하드웨어 리셋 후 0 반환
+static uint8_t twi_wait(void) {
+    uint16_t t = TWI_TIMEOUT;
+    while (!(TWCR & (1 << TWINT))) {
+ 5ae:	20 91 74 00 	lds	r18, 0x0074	; 0x800074 <__TEXT_REGION_LENGTH__+0x7e0074>
+ 5b2:	22 23       	and	r18, r18
+ 5b4:	44 f7       	brge	.-48     	; 0x586 <twi_wait+0x6>
+            _delay_us(10);
+            twi_init();   // SCL/SDA 재설정
+            return 0;
+        }
+    }
+    return 1;
+ 5b6:	81 e0       	ldi	r24, 0x01	; 1
+}
+ 5b8:	08 95       	ret
+
+000005ba <twi_start>:
+
+uint8_t twi_start(void) {
+    TWCR = (1 << TWINT) | (1 << TWSTA) | (1 << TWEN);
+ 5ba:	84 ea       	ldi	r24, 0xA4	; 164
+ 5bc:	80 93 74 00 	sts	0x0074, r24	; 0x800074 <__TEXT_REGION_LENGTH__+0x7e0074>
+    if (!twi_wait()) return 0;
+ 5c0:	df df       	rcall	.-66     	; 0x580 <twi_wait>
+ 5c2:	88 23       	and	r24, r24
+ 5c4:	79 f0       	breq	.+30     	; 0x5e4 <twi_start+0x2a>
+    return (TW_STATUS == TW_START || TW_STATUS == TW_REP_START);
+ 5c6:	80 91 71 00 	lds	r24, 0x0071	; 0x800071 <__TEXT_REGION_LENGTH__+0x7e0071>
+ 5ca:	88 7f       	andi	r24, 0xF8	; 248
+ 5cc:	88 30       	cpi	r24, 0x08	; 8
+ 5ce:	39 f0       	breq	.+14     	; 0x5de <twi_start+0x24>
+ 5d0:	80 91 71 00 	lds	r24, 0x0071	; 0x800071 <__TEXT_REGION_LENGTH__+0x7e0071>
+ 5d4:	88 7f       	andi	r24, 0xF8	; 248
+ 5d6:	80 31       	cpi	r24, 0x10	; 16
+ 5d8:	21 f4       	brne	.+8      	; 0x5e2 <twi_start+0x28>
+ 5da:	81 e0       	ldi	r24, 0x01	; 1
+ 5dc:	08 95       	ret
+ 5de:	81 e0       	ldi	r24, 0x01	; 1
+ 5e0:	08 95       	ret
+ 5e2:	80 e0       	ldi	r24, 0x00	; 0
+}
+ 5e4:	08 95       	ret
+
+000005e6 <twi_stop>:
+
+void twi_stop(void) {
+    TWCR = (1 << TWINT) | (1 << TWSTO) | (1 << TWEN);
+ 5e6:	84 e9       	ldi	r24, 0x94	; 148
+ 5e8:	80 93 74 00 	sts	0x0074, r24	; 0x800074 <__TEXT_REGION_LENGTH__+0x7e0074>
+ 5ec:	87 ec       	ldi	r24, 0xC7	; 199
+ 5ee:	90 e0       	ldi	r25, 0x00	; 0
+ 5f0:	01 97       	sbiw	r24, 0x01	; 1
+ 5f2:	f1 f7       	brne	.-4      	; 0x5f0 <twi_stop+0xa>
+ 5f4:	00 c0       	rjmp	.+0      	; 0x5f6 <twi_stop+0x10>
+ 5f6:	00 00       	nop
+ 5f8:	08 95       	ret
+
+000005fa <twi_write>:
+    _delay_us(50);
+}
+
+uint8_t twi_write(uint8_t data) {
+    TWDR = data;
+ 5fa:	80 93 73 00 	sts	0x0073, r24	; 0x800073 <__TEXT_REGION_LENGTH__+0x7e0073>
+    TWCR = (1 << TWINT) | (1 << TWEN);
+ 5fe:	84 e8       	ldi	r24, 0x84	; 132
+ 600:	80 93 74 00 	sts	0x0074, r24	; 0x800074 <__TEXT_REGION_LENGTH__+0x7e0074>
+    return twi_wait();
+ 604:	bd cf       	rjmp	.-134    	; 0x580 <twi_wait>
+}
+ 606:	08 95       	ret
+
+00000608 <ultrasonic_init>:
+// ECHO 측정: 25ms (400cm 왕복 ≈ 23.5ms)
+#define ECHO_START_TIMEOUT_MS  30
+#define ECHO_MEAS_TIMEOUT_MS   25
+
+void ultrasonic_init(void) {
+    TRIG_DDR  |=  (1 << TRIG_PIN);
+ 608:	87 b3       	in	r24, 0x17	; 23
+ 60a:	81 60       	ori	r24, 0x01	; 1
+ 60c:	87 bb       	out	0x17, r24	; 23
+    ECHO_DDR  &= ~(1 << ECHO_PIN);
+ 60e:	87 b3       	in	r24, 0x17	; 23
+ 610:	8d 7f       	andi	r24, 0xFD	; 253
+ 612:	87 bb       	out	0x17, r24	; 23
+    TRIG_PORT &= ~(1 << TRIG_PIN);
+ 614:	88 b3       	in	r24, 0x18	; 24
+ 616:	8e 7f       	andi	r24, 0xFE	; 254
+ 618:	88 bb       	out	0x18, r24	; 24
+ 61a:	08 95       	ret
+
+0000061c <ultrasonic_read_cm>:
+}
+
+uint16_t ultrasonic_read_cm(void) {
+ 61c:	8f 92       	push	r8
+ 61e:	9f 92       	push	r9
+ 620:	af 92       	push	r10
+ 622:	bf 92       	push	r11
+ 624:	cf 92       	push	r12
+ 626:	df 92       	push	r13
+ 628:	ef 92       	push	r14
+ 62a:	ff 92       	push	r15
+    uint32_t duration = 0;
+
+    // ── TRIG 펄스 10µs ───────────────────────────────
+    TRIG_PORT &= ~(1 << TRIG_PIN);
+ 62c:	88 b3       	in	r24, 0x18	; 24
+ 62e:	8e 7f       	andi	r24, 0xFE	; 254
+ 630:	88 bb       	out	0x18, r24	; 24
+ 632:	6a e0       	ldi	r22, 0x0A	; 10
+ 634:	6a 95       	dec	r22
+ 636:	f1 f7       	brne	.-4      	; 0x634 <ultrasonic_read_cm+0x18>
+ 638:	00 c0       	rjmp	.+0      	; 0x63a <ultrasonic_read_cm+0x1e>
+    _delay_us(2);
+    TRIG_PORT |=  (1 << TRIG_PIN);
+ 63a:	88 b3       	in	r24, 0x18	; 24
+ 63c:	81 60       	ori	r24, 0x01	; 1
+ 63e:	88 bb       	out	0x18, r24	; 24
+ 640:	85 e3       	ldi	r24, 0x35	; 53
+ 642:	8a 95       	dec	r24
+ 644:	f1 f7       	brne	.-4      	; 0x642 <ultrasonic_read_cm+0x26>
+ 646:	00 00       	nop
+    _delay_us(10);
+    TRIG_PORT &= ~(1 << TRIG_PIN);
+ 648:	88 b3       	in	r24, 0x18	; 24
+ 64a:	8e 7f       	andi	r24, 0xFE	; 254
+ 64c:	88 bb       	out	0x18, r24	; 24
+
+    // ── ECHO HIGH 될 때까지 대기 (최대 30ms) ─────────
+    // 기존: 30000 × _delay_us(1) 루프 → 최대 30ms 블로킹
+    // 변경: get_tick_ms() 비교 → 타임아웃 시 즉시 반환
+    uint32_t t0 = get_tick_ms();
+ 64e:	5c df       	rcall	.-328    	; 0x508 <get_tick_ms>
+ 650:	6b 01       	movw	r12, r22
+ 652:	7c 01       	movw	r14, r24
+    while (!(ECHO_PIN_REG & (1 << ECHO_PIN))) {
+        if ((get_tick_ms() - t0) >= ECHO_START_TIMEOUT_MS) return 999;
+ 654:	0b c0       	rjmp	.+22     	; 0x66c <ultrasonic_read_cm+0x50>
+ 656:	58 df       	rcall	.-336    	; 0x508 <get_tick_ms>
+ 658:	dc 01       	movw	r26, r24
+ 65a:	cb 01       	movw	r24, r22
+ 65c:	8c 19       	sub	r24, r12
+ 65e:	9d 09       	sbc	r25, r13
+ 660:	ae 09       	sbc	r26, r14
+ 662:	bf 09       	sbc	r27, r15
+ 664:	4e 97       	sbiw	r24, 0x1e	; 30
+ 666:	a1 05       	cpc	r26, r1
+ 668:	b1 05       	cpc	r27, r1
+ 66a:	70 f5       	brcc	.+92     	; 0x6c8 <ultrasonic_read_cm+0xac>
+
+    // ── ECHO HIGH 될 때까지 대기 (최대 30ms) ─────────
+    // 기존: 30000 × _delay_us(1) 루프 → 최대 30ms 블로킹
+    // 변경: get_tick_ms() 비교 → 타임아웃 시 즉시 반환
+    uint32_t t0 = get_tick_ms();
+    while (!(ECHO_PIN_REG & (1 << ECHO_PIN))) {
+ 66c:	b1 9b       	sbis	0x16, 1	; 22
+    }
+
+    // ── ECHO HIGH 유지 시간 측정 (최대 25ms) ─────────
+    // _delay_us(1) 카운팅으로 µs 정밀도 유지하면서
+    // ms 타임아웃으로 최대 블로킹 시간을 25ms로 제한
+    t0 = get_tick_ms();
+ 66e:	f3 cf       	rjmp	.-26     	; 0x656 <ultrasonic_read_cm+0x3a>
+ 670:	4b df       	rcall	.-362    	; 0x508 <get_tick_ms>
+ 672:	4b 01       	movw	r8, r22
+ 674:	5c 01       	movw	r10, r24
+    ECHO_DDR  &= ~(1 << ECHO_PIN);
+    TRIG_PORT &= ~(1 << TRIG_PIN);
+}
+
+uint16_t ultrasonic_read_cm(void) {
+    uint32_t duration = 0;
+ 676:	c1 2c       	mov	r12, r1
+ 678:	d1 2c       	mov	r13, r1
+ 67a:	76 01       	movw	r14, r12
+
+    // ── ECHO HIGH 유지 시간 측정 (최대 25ms) ─────────
+    // _delay_us(1) 카운팅으로 µs 정밀도 유지하면서
+    // ms 타임아웃으로 최대 블로킹 시간을 25ms로 제한
+    t0 = get_tick_ms();
+    while (ECHO_PIN_REG & (1 << ECHO_PIN)) {
+ 67c:	14 c0       	rjmp	.+40     	; 0x6a6 <ultrasonic_read_cm+0x8a>
+        duration++;
+ 67e:	6f ef       	ldi	r22, 0xFF	; 255
+ 680:	c6 1a       	sub	r12, r22
+ 682:	d6 0a       	sbc	r13, r22
+ 684:	e6 0a       	sbc	r14, r22
+ 686:	f6 0a       	sbc	r15, r22
+ 688:	85 e0       	ldi	r24, 0x05	; 5
+ 68a:	8a 95       	dec	r24
+ 68c:	f1 f7       	brne	.-4      	; 0x68a <ultrasonic_read_cm+0x6e>
+        _delay_us(1);
+        if ((get_tick_ms() - t0) >= ECHO_MEAS_TIMEOUT_MS) return 999;
+ 68e:	00 00       	nop
+ 690:	3b df       	rcall	.-394    	; 0x508 <get_tick_ms>
+ 692:	dc 01       	movw	r26, r24
+ 694:	cb 01       	movw	r24, r22
+ 696:	88 19       	sub	r24, r8
+ 698:	99 09       	sbc	r25, r9
+ 69a:	aa 09       	sbc	r26, r10
+ 69c:	bb 09       	sbc	r27, r11
+ 69e:	49 97       	sbiw	r24, 0x19	; 25
+ 6a0:	a1 05       	cpc	r26, r1
+ 6a2:	b1 05       	cpc	r27, r1
+ 6a4:	a0 f4       	brcc	.+40     	; 0x6ce <ultrasonic_read_cm+0xb2>
+
+    // ── ECHO HIGH 유지 시간 측정 (최대 25ms) ─────────
+    // _delay_us(1) 카운팅으로 µs 정밀도 유지하면서
+    // ms 타임아웃으로 최대 블로킹 시간을 25ms로 제한
+    t0 = get_tick_ms();
+    while (ECHO_PIN_REG & (1 << ECHO_PIN)) {
+ 6a6:	b1 99       	sbic	0x16, 1	; 22
+ 6a8:	ea cf       	rjmp	.-44     	; 0x67e <ultrasonic_read_cm+0x62>
+        if ((get_tick_ms() - t0) >= ECHO_MEAS_TIMEOUT_MS) return 999;
+    }
+
+    // ── 거리 계산 ────────────────────────────────────
+    // distance(cm) = duration(µs) / 58
+    uint16_t distance = (uint16_t)(duration / 58);
+ 6aa:	c7 01       	movw	r24, r14
+ 6ac:	b6 01       	movw	r22, r12
+ 6ae:	2a e3       	ldi	r18, 0x3A	; 58
+ 6b0:	30 e0       	ldi	r19, 0x00	; 0
+ 6b2:	40 e0       	ldi	r20, 0x00	; 0
+ 6b4:	50 e0       	ldi	r21, 0x00	; 0
+ 6b6:	44 d0       	rcall	.+136    	; 0x740 <__udivmodsi4>
+
+    if (distance < 1 || distance > 400) return 999;
+ 6b8:	c9 01       	movw	r24, r18
+ 6ba:	01 97       	sbiw	r24, 0x01	; 1
+ 6bc:	80 39       	cpi	r24, 0x90	; 144
+ 6be:	91 40       	sbci	r25, 0x01	; 1
+ 6c0:	48 f0       	brcs	.+18     	; 0x6d4 <ultrasonic_read_cm+0xb8>
+ 6c2:	87 ee       	ldi	r24, 0xE7	; 231
+ 6c4:	93 e0       	ldi	r25, 0x03	; 3
+ 6c6:	07 c0       	rjmp	.+14     	; 0x6d6 <ultrasonic_read_cm+0xba>
+    // ── ECHO HIGH 될 때까지 대기 (최대 30ms) ─────────
+    // 기존: 30000 × _delay_us(1) 루프 → 최대 30ms 블로킹
+    // 변경: get_tick_ms() 비교 → 타임아웃 시 즉시 반환
+    uint32_t t0 = get_tick_ms();
+    while (!(ECHO_PIN_REG & (1 << ECHO_PIN))) {
+        if ((get_tick_ms() - t0) >= ECHO_START_TIMEOUT_MS) return 999;
+ 6c8:	87 ee       	ldi	r24, 0xE7	; 231
+ 6ca:	93 e0       	ldi	r25, 0x03	; 3
+ 6cc:	04 c0       	rjmp	.+8      	; 0x6d6 <ultrasonic_read_cm+0xba>
+    // ms 타임아웃으로 최대 블로킹 시간을 25ms로 제한
+    t0 = get_tick_ms();
+    while (ECHO_PIN_REG & (1 << ECHO_PIN)) {
+        duration++;
+        _delay_us(1);
+        if ((get_tick_ms() - t0) >= ECHO_MEAS_TIMEOUT_MS) return 999;
+ 6ce:	87 ee       	ldi	r24, 0xE7	; 231
+ 6d0:	93 e0       	ldi	r25, 0x03	; 3
+ 6d2:	01 c0       	rjmp	.+2      	; 0x6d6 <ultrasonic_read_cm+0xba>
+    // ── 거리 계산 ────────────────────────────────────
+    // distance(cm) = duration(µs) / 58
+    uint16_t distance = (uint16_t)(duration / 58);
+
+    if (distance < 1 || distance > 400) return 999;
+    return distance;
+ 6d4:	c9 01       	movw	r24, r18
+}
+ 6d6:	ff 90       	pop	r15
+ 6d8:	ef 90       	pop	r14
+ 6da:	df 90       	pop	r13
+ 6dc:	cf 90       	pop	r12
+ 6de:	bf 90       	pop	r11
+ 6e0:	af 90       	pop	r10
+ 6e2:	9f 90       	pop	r9
+ 6e4:	8f 90       	pop	r8
+ 6e6:	08 95       	ret
+
+000006e8 <main>:
+#include "drivers/buzzer.h"
+#include "app/sensor_fusion.h"
+#include "app/rule_based.h"
+#include "app/output_control.h"
+
+int main(void) {
+ 6e8:	cf 93       	push	r28
+ 6ea:	df 93       	push	r29
+ 6ec:	00 d0       	rcall	.+0      	; 0x6ee <main+0x6>
+ 6ee:	00 d0       	rcall	.+0      	; 0x6f0 <main+0x8>
+ 6f0:	cd b7       	in	r28, 0x3d	; 61
+ 6f2:	de b7       	in	r29, 0x3e	; 62
+    timer2_init();
+ 6f4:	01 df       	rcall	.-510    	; 0x4f8 <timer2_init>
+    sensor_fusion_init();
+ 6f6:	5a dd       	rcall	.-1356   	; 0x1ac <sensor_fusion_init>
+    output_control_init();
+ 6f8:	e7 dc       	rcall	.-1586   	; 0xc8 <output_control_init>
+ 6fa:	78 94       	sei
+
+    sei();
+ 6fc:	1b 82       	std	Y+3, r1	; 0x03
+
+    SensorData data;
+    RiskResult result;
+    result.level = LEVEL_LOW;
+ 6fe:	1c 82       	std	Y+4, r1	; 0x04
+    result.type  = RISK_NONE;
+ 700:	81 2c       	mov	r8, r1
+
+    uint32_t last_sensor_ms = 0;
+ 702:	91 2c       	mov	r9, r1
+
+    while (1) {
+        buzzer_update();
+ 704:	54 01       	movw	r10, r8
+ 706:	9e dd       	rcall	.-1220   	; 0x244 <buzzer_update>
+
+        uint32_t now = get_tick_ms();
+ 708:	ff de       	rcall	.-514    	; 0x508 <get_tick_ms>
+ 70a:	6b 01       	movw	r12, r22
+ 70c:	7c 01       	movw	r14, r24
+ 70e:	dc 01       	movw	r26, r24
+        if ((now - last_sensor_ms) >= 100) {
+ 710:	cb 01       	movw	r24, r22
+ 712:	88 19       	sub	r24, r8
+ 714:	99 09       	sbc	r25, r9
+ 716:	aa 09       	sbc	r26, r10
+ 718:	bb 09       	sbc	r27, r11
+ 71a:	84 36       	cpi	r24, 0x64	; 100
+ 71c:	91 05       	cpc	r25, r1
+ 71e:	a1 05       	cpc	r26, r1
+ 720:	b1 05       	cpc	r27, r1
+ 722:	88 f3       	brcs	.-30     	; 0x706 <main+0x1e>
+            last_sensor_ms = now;
+
+            sensor_fusion_read(&data);
+ 724:	ce 01       	movw	r24, r28
+ 726:	01 96       	adiw	r24, 0x01	; 1
+ 728:	43 dd       	rcall	.-1402   	; 0x1b0 <sensor_fusion_read>
+            result = rule_based_judge(&data);
+ 72a:	ce 01       	movw	r24, r28
+ 72c:	01 96       	adiw	r24, 0x01	; 1
+ 72e:	2d dd       	rcall	.-1446   	; 0x18a <rule_based_judge>
+ 730:	9c 83       	std	Y+4, r25	; 0x04
+ 732:	8b 83       	std	Y+3, r24	; 0x03
+            output_control_update(&result);
+ 734:	ce 01       	movw	r24, r28
+ 736:	03 96       	adiw	r24, 0x03	; 3
+ 738:	cd dc       	rcall	.-1638   	; 0xd4 <output_control_update>
+ 73a:	46 01       	movw	r8, r12
+    while (1) {
+        buzzer_update();
+
+        uint32_t now = get_tick_ms();
+        if ((now - last_sensor_ms) >= 100) {
+            last_sensor_ms = now;
+ 73c:	57 01       	movw	r10, r14
+ 73e:	e3 cf       	rjmp	.-58     	; 0x706 <main+0x1e>
+
+00000740 <__udivmodsi4>:
+ 740:	a1 e2       	ldi	r26, 0x21	; 33
+ 742:	1a 2e       	mov	r1, r26
+ 744:	aa 1b       	sub	r26, r26
+ 746:	bb 1b       	sub	r27, r27
+ 748:	fd 01       	movw	r30, r26
+ 74a:	0d c0       	rjmp	.+26     	; 0x766 <__udivmodsi4_ep>
+
+0000074c <__udivmodsi4_loop>:
+ 74c:	aa 1f       	adc	r26, r26
+ 74e:	bb 1f       	adc	r27, r27
+ 750:	ee 1f       	adc	r30, r30
+ 752:	ff 1f       	adc	r31, r31
+ 754:	a2 17       	cp	r26, r18
+ 756:	b3 07       	cpc	r27, r19
+ 758:	e4 07       	cpc	r30, r20
+ 75a:	f5 07       	cpc	r31, r21
+ 75c:	20 f0       	brcs	.+8      	; 0x766 <__udivmodsi4_ep>
+ 75e:	a2 1b       	sub	r26, r18
+ 760:	b3 0b       	sbc	r27, r19
+ 762:	e4 0b       	sbc	r30, r20
+ 764:	f5 0b       	sbc	r31, r21
+
+00000766 <__udivmodsi4_ep>:
+ 766:	66 1f       	adc	r22, r22
+ 768:	77 1f       	adc	r23, r23
+ 76a:	88 1f       	adc	r24, r24
+ 76c:	99 1f       	adc	r25, r25
+ 76e:	1a 94       	dec	r1
+ 770:	69 f7       	brne	.-38     	; 0x74c <__udivmodsi4_loop>
+ 772:	60 95       	com	r22
+ 774:	70 95       	com	r23
+ 776:	80 95       	com	r24
+ 778:	90 95       	com	r25
+ 77a:	9b 01       	movw	r18, r22
+ 77c:	ac 01       	movw	r20, r24
+ 77e:	bd 01       	movw	r22, r26
+ 780:	cf 01       	movw	r24, r30
+ 782:	08 95       	ret
+
+00000784 <_exit>:
+ 784:	f8 94       	cli
+
+00000786 <__stop_program>:
+ 786:	ff cf       	rjmp	.-2      	; 0x786 <__stop_program>
